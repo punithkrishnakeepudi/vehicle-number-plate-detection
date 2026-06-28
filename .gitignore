@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python caching / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch / YOLO model weights
+*.pt
+license_plate_detector.pt
+yolov8n.pt
+
+# User uploads and result images
+static/uploads/*
+static/results/*
+
+# OS/IDE files
+.DS_Store
+.vscode/
+.idea/
